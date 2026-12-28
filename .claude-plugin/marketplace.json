@@ -1,0 +1,14 @@
+{
+  "name": "bounds",
+  "description": "Install Bounds, a Claude Code plugin that stops Claude Code from doing extra work.",
+  "owner": {
+    "name": "Bounds"
+  },
+  "plugins": [
+    {
+      "name": "bounds",
+      "source": "./bounds",
+      "description": "Stops Claude Code from doing extra work: blocks web search, web fetch, subagents and dangerous shell commands, and caps a task at 25 tool calls (12 in strict mode)."
+    }
+  ]
+}

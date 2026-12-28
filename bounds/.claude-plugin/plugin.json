@@ -1,0 +1,8 @@
+{
+  "name": "bounds",
+  "displayName": "Bounds",
+  "version": "1.0.0",
+  "description": "Stops Claude Code from doing extra work: minimal-work rules, tool gates, and a per-prompt step cap.",
+  "license": "MIT",
+  "keywords": ["bounds", "minimal", "limits", "hooks", "productivity"]
+}
